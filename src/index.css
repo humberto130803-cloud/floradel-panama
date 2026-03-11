@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #E8336D;
+  --color-primary-dark: #8B1A3C;
+  --color-primary-light: #F4698B;
+  --color-primary-deeper: #5C0E27;
+  --color-accent-green: #4CAF7D;
+  --color-accent-green-dark: #2E7D55;
+  --color-cream: #FAF7F2;
+  --color-cream-dark: #F0EAE0;
+  --color-gold: #C9A84C;
+  --color-gold-light: #E8C97A;
+  --color-red-accent: #C0392B;
+
+  --font-heading: 'Bodoni Moda', serif;
+  --font-body: 'Jost', sans-serif;
+}
+
+@layer base {
+  html {
+    background: #8B1A3C;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-body);
+    background: #FAF7F2;
+    color: #1a0a10;
+    margin: 0;
+    padding: 0;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+}
